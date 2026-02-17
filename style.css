@@ -1,0 +1,21 @@
+h1{
+    color: #ff1a1a;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 35px;
+    text-align: center;
+    text-shadow:
+        0 0 5px #FF1A1A,   
+        0 0 10px #FF1A1A,  
+        0 0 20px #FF0000,  
+        0 0 30px #FF0000,  
+        0 0 40px #FF4D4D; 
+}
+
+mark {
+    background-color: #FF1A1A; 
+    color: #000000;            
+    padding: 0 5px;            
+    border-radius: 3px;        
+    font-weight: bold;         
+}
+
